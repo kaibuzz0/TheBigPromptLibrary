@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-16T23:59:34Z",
+  "source_commit": "ec5554430d5f1604c2d3904f147af02b728177fc",
+  "repo": {
+    "id": "thebigpromptlibrary",
+    "full_name": "kaibuzz0/TheBigPromptLibrary",
+    "url": "https://github.com/kaibuzz0/TheBigPromptLibrary",
+    "default_branch": "main"
+  },
+  "stats": {
+    "tracked_files": 2156,
+    "python_files": 16,
+    "javascript_typescript_files": 2,
+    "workflow_files": 1,
+    "test_files": 19
+  },
+  "tools": [],
+  "toolsets": [],
+  "cases": [],
+  "opportunities": [],
+  "intelligence": [],
+  "sources": [],
+  "prompts": [],
+  "evidence": [],
+  "agent_ops": {},
+  "activity": [
+    {
+      "id": "ec5554430d5f1604c2d3904f147af02b728177fc",
+      "type": "commit",
+      "title": "Connect repository to GitHub Command Site",
+      "timestamp": "2026-08-16T18:59:20-05:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/ec5554430d5f1604c2d3904f147af02b728177fc"
+    },
+    {
+      "id": "655667d2dd43bad65f189ec49d8606bf3e8d967e",
+      "type": "commit",
+      "title": "Add Articles section to main README with individual article links",
+      "timestamp": "2026-02-21T12:44:37-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/655667d2dd43bad65f189ec49d8606bf3e8d967e"
+    },
+    {
+      "id": "77ed7d17ab403af308b273e0e77d820978857081",
+      "type": "commit",
+      "title": "Merge PR #47 contributions (Gemini 3 Flash + GitHub Copilot web)",
+      "timestamp": "2026-02-21T12:11:56-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/77ed7d17ab403af308b273e0e77d820978857081"
+    },
+    {
+      "id": "365377e5948dc4bb052b043fd71ea80c4b2740dc",
+      "type": "commit",
+      "title": "Add Gemini 3 Flash (Android) and GitHub Copilot (web) system prompts",
+      "timestamp": "2026-02-21T12:11:49-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/365377e5948dc4bb052b043fd71ea80c4b2740dc"
+    },
+    {
+      "id": "a0725b2ee1a1338ddec2806a9d021785b5374cf3",
+      "type": "commit",
+      "title": "Merge branch 'add-github-copilot-cli-prompt'",
+      "timestamp": "2026-02-21T11:31:18-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/a0725b2ee1a1338ddec2806a9d021785b5374cf3"
+    },
+    {
+      "id": "2ce161c11b128b5a651c9dc97284207d1ad4a400",
+      "type": "commit",
+      "title": "Add GitHub Copilot CLI v0.0.414 system prompt and templatize runtime fields",
+      "timestamp": "2026-02-21T11:30:26-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/2ce161c11b128b5a651c9dc97284207d1ad4a400"
+    },
+    {
+      "id": "291a7117203f3f5829897341c75853d3ce990735",
+      "type": "commit",
+      "title": "Format system prompt with markdown code fence",
+      "timestamp": "2026-01-21T22:01:35-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/291a7117203f3f5829897341c75853d3ce990735"
+    },
+    {
+      "id": "4a0007daceb7e155307d1447e1a175fd5ef4c50c",
+      "type": "commit",
+      "title": "Merge pull request #45 from 0xeb/add-github-copilot-cli-prompt",
+      "timestamp": "2026-01-21T21:21:33-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/4a0007daceb7e155307d1447e1a175fd5ef4c50c"
+    },
+    {
+      "id": "4238481729b0e18ecfb2d0b6a0fada6469ea0013",
+      "type": "commit",
+      "title": "Add GitHub Copilot CLI system prompt",
+      "timestamp": "2026-01-21T19:57:51-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/4238481729b0e18ecfb2d0b6a0fada6469ea0013"
+    },
+    {
+      "id": "9daaaf518716132ef4f32118181019130ae55407",
+      "type": "commit",
+      "title": "Add Claude Cowork system prompt and standardize date format to YYYYMMDD",
+      "timestamp": "2026-01-13T21:23:12-08:00",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/commit/9daaaf518716132ef4f32118181019130ae55407"
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "name": "GitHub repository",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary"
+    },
+    {
+      "id": "actions",
+      "name": "GitHub Actions",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/actions"
+    },
+    {
+      "id": "issues",
+      "name": "Issues",
+      "url": "https://github.com/kaibuzz0/TheBigPromptLibrary/issues"
+    }
+  ]
+}
